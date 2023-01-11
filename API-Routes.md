@@ -47,6 +47,6 @@
 - Method: POST
 - Route: /api/questions/:userId
 
-## UPDATE QUESTION BY USER ID
+### UPDATE QUESTION BY USER ID
 - Method: PUT
 - Route: /api/questions/:userId
