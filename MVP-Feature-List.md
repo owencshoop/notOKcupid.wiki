@@ -4,23 +4,23 @@
 * Users can only access splash/login/sign up when not logged in
 * Upon login User will be redirected to their Dashboard (?)
 
-## 2. Browse other Users by location and "looking for" (CRD)
-* This will be the "Discover" page
-* Logged in Users can browse other Users they have been paired with based on location and personality answers match percentage
-  - a single user profile will be displayed at a time, and a new one will be generated each time you like or dislike them.
-* Logged in Users can "like" other Users to potentially "match"
-* Logged in Users can remove Users from the search group by "disliking"
+## 2. Browse other Users by location and "looking for" (CRUD)
+* Logged in Users can set their "search radius"/ location to browse in
+* Logged in Users can browse other Users within their radius
+* Logged in Users can edit/update their "search radius"/location
+* Logged in Users can "dislike" Users to remove them from their search group.
+
+## 3. Likes
+* Logged in Users can "like" other Users
+* Logged in Users can view Users they have "liked"
+* Logged in Users can view Users who have "liked" them
+* Logged in Users can "dislike" 
  
 
-## 3. Matches (CRD)
-* Logged in Users can view Users they have "liked" that "liked" them back (Matches)
-  - Maybe a list of "matches" that are links to User profiles? Where to put this?
-* Logged in Users can remove Matches (unliking?)
-
-## 4. Messages (CR)
+## 4. Matches/ Messages 
 * Logged in Users can start a chat/ send messages only to Users they have been Matched with
 * Logged in Users can view all previous messages/ conversations with other Users
-
+* Logged in Users can "unmatch" or "dislike" (delete) their matches
 
 
 ## 5. Personality Questions (CRUD)
