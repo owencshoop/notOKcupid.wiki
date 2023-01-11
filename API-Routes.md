@@ -1,40 +1,45 @@
-## GET ALL USERS
+## USERS
+### GET ALL USERS
 - Method: GET
 - Route: /api/users
 
-## GET DISLIKES BY CURRENT USER ID
+## DISLIKES
+### GET DISLIKES BY CURRENT USER ID
 - Method: GET
 - Route: /api/dislikes/:userId
 
-## DISLIKE USER BY ID
+### DISLIKE USER BY ID
 - Method: POST
 - Route: /api/dislikes
 
-## LIKE USER BY ID
+### LIKE USER BY ID
 - Method: POST
 - Route: /api/likes
 
-## GET MISMATCHES BY CURRENT USER ID
+## MISMATCHES
+### GET MISMATCHES BY CURRENT USER ID
 - Method: GET
 - Route: /api/mismatches/:userId
 
-## DELETE MATCH BY CURRENT USER ID
+### DELETE MATCH BY CURRENT USER ID
 - Method: DELETE
 - Route: /api/mismatches/:userId
 
-## GET MESSAGES BY CURRENT USER ID
+## MESSAGES
+### GET MESSAGES BY CURRENT USER ID
 - Method: GET
 - Route: /api/messages/:userId
 
-## SEND MESSAGES BY USER ID
+### SEND MESSAGES BY USER ID
 - Method: POST
 - Route: /api/messages
 
-## GET ALL QUESTION ANSWERS BY USER ID
+## QUESTIONS
+### GET ALL QUESTION ANSWERS BY USER ID
 - Method: GET
 - Route: /api/questions/:userId
 
-## ANSWER QUESTION BY USER ID
+### ANSWER QUESTION BY USER ID
 - Method: POST
 - Route: /api/questions/:userId
 
