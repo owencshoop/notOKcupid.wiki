@@ -4,13 +4,13 @@
 * Users can only access splash/login/sign up when not logged in
 * Upon login User will be redirected to their Dashboard (?)
 
-## 2. Browse and Search other Users by location and "looking for" (Likes)
+## 2. Browse and Search other Users by location and "looking for" 
 * Will this be "Discover"/Dashboard page?
 * Logged in Users can browse other Users they have been paired with based on location and personality answers match percentage
-   - (These will be shown on the Dashboard?)
-* Logged in Users can search other Users by profile "looking for" attributes (?)
-* Logged in Users can "Like" other Users 
-* Logged in Users can "Unlike" or delete their likes of other Users 
+* Logged in Users can search other Users by location and match percentage
+* Logged in Users can "like" other Users to potentially "match"
+* Logged in Users can remove Users from the search group by "disliking"
+ 
 
 ## 3. Matches
 * Logged in Users can view Users they have "liked" that "liked" them back (Matches)
@@ -24,4 +24,7 @@
 * (can they edit the messages?)
 
 ## 5. Personality Questions
-* Need to plan the structure of this
+* Logged in Users can answer questions to find their "incompatibility" with other Users
+* Logged in Users can view the answers of other Users
+* Logged in Users can edit/update their answers to personality questions
+* Logged in Users can delete their answers to personality questions
