@@ -1,3 +1,5 @@
+Not OK, Cupid is a site where users are matched based on "incompatibility". Users can browse other users, "dislike" them, and engage in conversation when they are matched
+
 ## 1. New account creation, log in, log out, and guest/demo login
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
