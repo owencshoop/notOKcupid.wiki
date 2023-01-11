@@ -17,6 +17,10 @@
 - Route: /api/dislikes
 
 ## MISMATCHES
+### CREATE A MATCH
+- Method: POST
+- Route: /api/mismatches
+
 ### GET MISMATCHES BY CURRENT USER ID
 - Method: GET
 - Route: /api/mismatches/:userId
