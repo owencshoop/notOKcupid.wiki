@@ -20,8 +20,8 @@
 ## 4. Messages
 * Logged in Users can start a chat/ send messages only to Users they have been Matched with
 * Logged in Users can view all previous messages/ conversations with other Users
-* Logged in Users can delete conversations with other Users
-* (can they edit the messages?)
+
+
 
 ## 5. Personality Questions
 * Logged in Users can answer questions to find their "incompatibility" with other Users
