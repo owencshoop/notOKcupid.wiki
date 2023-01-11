@@ -37,16 +37,16 @@
 ### Update
 * As a user, I would like to update my search radius,  my location, or my match percentage 
 ### Delete	
-* As a user I want to remove certain users that I dislike or want to pass on
+* As a user I want to remove certain users that I "like" or want to pass on
 
-## Likes 
+## Dislikes 
 ### Create
-* As a user, I would like to be able to like other users
+* As a user, I would like to be able to dislike other users
 ### Read
-* As a user, I would like to be able to see users who have liked me.
-* As a user, I would like to be able to see users I have like.
+* As a user, I would like to be able to see users who have disliked me.
+* As a user, I would like to be able to see users I have disliked.
 ### Delete
-* As a user, I would like to be able to dislike a user I have liked or has liked me.
+* As a user, I would like to be able to "like" a user I have disliked or has disliked me.
 
 ## Matches/Messages
 ### Create
@@ -54,7 +54,7 @@
 ### Read
 * As a user, I want to be able to read messages sent from other users with whom I’ve matched.
 ### Delete
-* As a user, I would like to be able to dislike people I am no longer interested in.
+* As a user, I would like to be able to like people I am no longer interested in.
 
 ## Personality questions
 ### Create
