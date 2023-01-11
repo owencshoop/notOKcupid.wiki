@@ -7,7 +7,6 @@
 ## 2. Browse and Search other Users by location and "looking for" 
 * Will this be "Discover"/Dashboard page?
 * Logged in Users can browse other Users they have been paired with based on location and personality answers match percentage
-* Logged in Users can search other Users by location and match percentage
 * Logged in Users can "like" other Users to potentially "match"
 * Logged in Users can remove Users from the search group by "disliking"
  
