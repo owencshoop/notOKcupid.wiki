@@ -26,7 +26,7 @@
 ### Log Out
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
   * While on any page of the site:
-    * I can log out of my account and be redirected to a page displaying recent FauxTweets.
+    * I can log out of my account and be redirected to a page displaying users within my filter radius.
       * So that I can easily log out to keep my information secure.
 
 ## Browse and search other users by location
@@ -38,11 +38,24 @@
 * As a user, I would like to update my search radius,  my location, or my match percentage 
 ### Delete	
 * As a user I want to remove certain users that I dislike or want to pass on
-## Messaging
+
+## Likes 
+### Create
+* As a user, I would like to be able to like other users
+### Read
+* As a user, I would like to be able to see users who have liked me.
+* As a user, I would like to be able to see users I have like.
+### Delete
+* As a user, I would like to be able to dislike a user I have liked or has liked me.
+
+## Matches/Messages
 ### Create
 * As a user, I want to be able to create and send messages to other users with whom I’ve matched.
 ### Read
 * As a user, I want to be able to read messages sent from other users with whom I’ve matched.
+### Delete
+* As a user, I would like to be able to dislike people I am no longer interested in.
+
 ## Personality questions
 ### Create
 * As a user, I want to be able to answer questions to find incompatibility with other users
@@ -52,8 +65,13 @@
 * As a user, I want to be able to update my answers to previously answered questions.
 ### Delete
 * As a user, I want to be able to delete my answer to a question
-## Match percentages based on questions answers
-### Create/Read
-* As a user, I want to be able to view users based on our incompatibility rating
+
+## Profile Page
+### Create
+* As a user, I would like to be able to create a profile with my personal information and photos.
+### Read 
+* As a user, I would like to be able to view my profile page.
+### Update
+* As a user, I would like to be able to edit/update their personal profile.
 ### Delete
-* As a user, I want to be able to unmatch from a match
+* As a user, I would like to be able to delete my profile.
