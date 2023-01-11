@@ -10,17 +10,17 @@
 * Logged in Users can edit/update their "search radius"/location
 * Logged in Users can "dislike" Users to remove them from their search group.
 
-## 3. Likes (CRUD)
-* Logged in Users can "like" other Users
-* Logged in Users can view Users they have "liked"
-* Logged in Users can view Users who have "liked" them
-* Logged in Users can "dislike" 
+## 3. Dislikes (CRU)
+* Logged in Users can "dislike" other Users
+* Logged in Users can view Users they have "disliked"
+* Logged in Users can view Users who have "disliked" them
+* Logged in Users can "like" or delete dislikes of other users 
  
 
-## 4. Matches/ Messages (CRD)
+## 4. Mismatches/ Messages (CRD)
 * Logged in Users can start a chat/ send messages only to Users they have been Matched with
 * Logged in Users can view all previous messages/ conversations with other Users
-* Logged in Users can "unmatch" or "dislike" (delete) their matches
+* Logged in Users can "unmatch" (delete) their matches
 
 
 ## 5. Personality Questions (CRUD)
