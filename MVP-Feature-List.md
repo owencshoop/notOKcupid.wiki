@@ -4,7 +4,7 @@
 * Users can only access splash/login/sign up when not logged in
 * Upon login User will be redirected to their Dashboard (?)
 
-## 2. Browse other Users by location and "looking for" (CRUD)
+## 2. Browse other Users by location (CRUD)
 * Logged in Users can set their "search radius"/ location to browse in
 * Logged in Users can browse other Users within their radius
 * Logged in Users can edit/update their "search radius"/location
