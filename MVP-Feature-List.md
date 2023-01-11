@@ -5,8 +5,9 @@
 * Upon login User will be redirected to their Dashboard (?)
 
 ## 2. Browse and Search other Users by location and "looking for" 
-* Will this be "Discover"/Dashboard page?
+* This will be the "Discover" page
 * Logged in Users can browse other Users they have been paired with based on location and personality answers match percentage
+  - a single user profile will be displayed at a time, and a new one will be generated each time you like or dislike them.
 * Logged in Users can "like" other Users to potentially "match"
 * Logged in Users can remove Users from the search group by "disliking"
  
