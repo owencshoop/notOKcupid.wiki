@@ -31,7 +31,6 @@
 
 ## 6. Profile Page (CRUD)
 * Logged in Users can create a profile with personal information and photos
-* Logged in Users can view other Users profile 
-  - like button?
+* Logged in Users can view their profile page
 * Logged in Users can edit/update their personal profile
 * Logged in Users can delete their profile/account
