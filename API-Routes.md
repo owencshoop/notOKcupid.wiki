@@ -13,8 +13,8 @@
 - Route: /api/dislikes
 
 ### LIKE USER BY ID
-- Method: POST
-- Route: /api/likes
+- Method: DELETE
+- Route: /api/dislikes
 
 ## MISMATCHES
 ### GET MISMATCHES BY CURRENT USER ID
