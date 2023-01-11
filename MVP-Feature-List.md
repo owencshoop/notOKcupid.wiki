@@ -8,7 +8,7 @@
 * Logged in Users can set their "search radius"/ location to browse in
 * Logged in Users can browse other Users within their radius
 * Logged in Users can edit/update their "search radius"/location
-* Logged in Users can "dislike" Users to remove them from their search group.
+* Logged in Users can "like" Users to remove them from their search group.
 
 ## 3. Dislikes (CRU)
 * Logged in Users can "dislike" other Users
