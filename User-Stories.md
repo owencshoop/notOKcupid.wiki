@@ -48,11 +48,11 @@
 ### Delete
 * As a user, I would like to be able to "like" a user I have disliked or has disliked me.
 
-## Matches/Messages
+## Mismatches/Messages
 ### Create
-* As a user, I want to be able to create and send messages to other users with whom I’ve matched.
+* As a user, I want to be able to create and send messages to other users with whom I’ve mismatched.
 ### Read
-* As a user, I want to be able to read messages sent from other users with whom I’ve matched.
+* As a user, I want to be able to read messages sent from other users with whom I’ve mismatched.
 ### Delete
 * As a user, I would like to be able to like people I am no longer interested in.
 
