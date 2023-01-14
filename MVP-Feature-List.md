@@ -4,19 +4,19 @@ Not OK, Cupid is a site where users are matched based on "incompatibility". User
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
 * Users can only access splash/login/sign up when not logged in
-* Upon login User will be redirected to their Dashboard (?)
+* Upon login User will be redirected to their Discover
 
-## 2. Browse other Users by location (CRUD)
-* Logged in Users can set their "search radius"/ location to browse in
-* Logged in Users can browse other Users within their radius
-* Logged in Users can edit/update their "search radius"/location
-* Logged in Users can "like" Users to remove them from their search group.
+## 2. Browse other Users by age range (CRUD)
+* Logged in Users can set their preferred age range to browse in
+* Logged in Users can browse other Users within their age ranger
+* Logged in Users can edit/update their preferred age range
+* Logged in Users can "like" or "dislike" Users to remove them from their search group.
 
-## 3. Dislikes (CRU)
-* Logged in Users can "dislike" other Users
-* Logged in Users can view Users they have "disliked"
-* Logged in Users can view Users who have "disliked" them
-* Logged in Users can "like" or delete dislikes of other users 
+## 3. Dislikes & Likes (CRD)
+* Logged in Users can "dislike"/ "like other Users
+* Logged in Users can view Users they have "disliked" or "liked"
+* Logged in Users can view Users who have "disliked"  or "liked" them
+* Logged in Users can delete their "likes" or "dislikes"  
  
 
 ## 4. Mismatches/ Messages (CRD)
