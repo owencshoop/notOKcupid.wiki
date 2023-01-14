@@ -52,9 +52,9 @@
 - Method: GET
 - Route: /api/mismatches/:userId
 
-### DELETE MATCH BY CURRENT USER ID
+### DELETE MISMATCH BY MISMATCH ID
 - Method: DELETE
-- Route: /api/mismatches/:userId
+- Route: /api/mismatches/:mismatchId
 
 
 ## MESSAGES
