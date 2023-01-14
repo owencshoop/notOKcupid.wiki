@@ -11,6 +11,18 @@
 - Method: POST
 - Route: /api/auth/signup
 
+### DELETE USER
+- Method: DELETE
+- Route: /api/users/:userId
+
+### LOGIN USER
+- Method: POST
+- Route: /api/auth/login
+
+### LOGOUT USER
+- Method: GET
+- Route: /api/auth/logout
+
 
 ## DISLIKES
 
