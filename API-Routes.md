@@ -3,11 +3,12 @@
 - Method: GET
 - Route: /api/users
 
+### UPDATE USER INFO
+- Method: PUT
+- Route: /api/users/:userid
+
 
 ## DISLIKES
-### GET DISLIKES BY CURRENT USER ID
-- Method: GET
-- Route: /api/dislikes/:userId
 
 ### DISLIKE USER BY ID
 - Method: POST
@@ -19,7 +20,7 @@
 
 
 ## MISMATCHES
-### CREATE A MATCH
+### CREATE A MISMATCH
 - Method: POST
 - Route: /api/mismatches
 
@@ -33,9 +34,6 @@
 
 
 ## MESSAGES
-### GET MESSAGES BY CURRENT USER ID
-- Method: GET
-- Route: /api/messages/:userId
 
 ### SEND MESSAGES BY USER ID
 - Method: POST
@@ -43,9 +41,6 @@
 
 
 ## QUESTIONS
-### GET ALL QUESTION ANSWERS BY USER ID
-- Method: GET
-- Route: /api/questions/:userId
 
 ### ANSWER QUESTION BY USER ID
 - Method: POST
