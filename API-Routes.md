@@ -7,16 +7,28 @@
 - Method: PUT
 - Route: /api/users/:userid
 
+### CREATE NEW USER
+- Method: POST
+- Route: /api/auth/signup
+
 
 ## DISLIKES
 
 ### DISLIKE USER BY ID
 - Method: POST
-- Route: /api/dislikes
+- Route: /api/users/:userID/dislikes
 
 ### LIKE USER BY ID
+- Method: POST
+- Route: /api/users/:userId/likes
+
+### DELETE DISLIKE USER BY ID
 - Method: DELETE
-- Route: /api/dislikes
+- Route: /api/users/:userID/dislikes
+
+### DELETE LIKE USER BY ID
+- Method: DELETE
+- Route: /api/users/:userID/likes
 
 
 ## MISMATCHES
@@ -42,10 +54,8 @@
 
 ## QUESTIONS
 
-### ANSWER QUESTION BY USER ID
-- Method: POST
-- Route: /api/questions/:userId
-
-### UPDATE QUESTION BY USER ID
+### ANSWER/ UPDATE QUESTION BY USER ID
+- This route is a PUT because all questions are generated when the User signs up
 - Method: PUT
 - Route: /api/questions/:userId
+
