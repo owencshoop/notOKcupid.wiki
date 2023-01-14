@@ -59,9 +59,9 @@
 
 ## MESSAGES
 
-### SEND MESSAGES BY USER ID
+### SEND MESSAGES BY MISMATCH ID
 - Method: POST
-- Route: /api/messages
+- Route: /api/messages/:mismatchId
 
 
 ## QUESTIONS
