@@ -61,7 +61,7 @@
 
 ### SEND MESSAGES BY MISMATCH ID
 - Method: POST
-- Route: /api/messages/:userId/:mismatchId
+- Route: /api/messages/:mismatchId
 
 
 ## QUESTIONS
