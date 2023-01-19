@@ -6,7 +6,7 @@ Not OK, Cupid is a site where users are matched based on "incompatibility". User
 * Users can only access splash/login/sign up when not logged in
 * Upon login User will be redirected to their Discover
 
-## 2. Browse other Users by age range (CRUD)
+## 2. Browse other Users by age range and gender preferences (CRUD)
 * Logged in Users can set their preferred age range to browse in
 * Logged in Users can browse other Users within their age ranger
 * Logged in Users can edit/update their preferred age range
@@ -19,15 +19,13 @@ Not OK, Cupid is a site where users are matched based on "incompatibility". User
 * Logged in Users can delete their "likes" or "dislikes"  
  
 
-## 4. Mismatches/ Messages (CRD)
+## 4. Mismatches/ Messages (CR)
 * Logged in Users can start a chat/ send messages only to Users they have been Matched with
 * Logged in Users can view all previous messages/ conversations with other Users
-* Logged in Users can "unmatch" (delete) their matches
 
 
 ## 5. Personality Questions (CRUD)
 * Logged in Users can answer questions to find their "incompatibility" with other Users
-* Logged in Users can view the answers of other Users
 * Logged in Users can edit/update their answers to personality questions
 * Logged in Users can delete their answers to personality questions
 
