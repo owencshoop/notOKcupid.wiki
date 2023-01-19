@@ -71,3 +71,119 @@
 - Method: PUT
 - Route: /api/questions/:userId
 
+{
+  "/": [
+    [
+      "GET"
+    ], 
+    "\n    This route will direct to the public directory in our\n    react builds in the production environment for favicon\n    or index.html requests\n    "
+  ], 
+  "/<path:path>": [
+    [
+      "GET"
+    ], 
+    "\n    This route will direct to the public directory in our\n    react builds in the production environment for favicon\n    or index.html requests\n    "
+  ], 
+  "/api/auth/": [
+    [
+      "GET"
+    ], 
+    "\n    Authenticates a user.\n    "
+  ], 
+  "/api/auth/login": [
+    [
+      "POST"
+    ], 
+    "\n    Logs a user in\n    "
+  ], 
+  "/api/auth/logout": [
+    [
+      "GET"
+    ], 
+    "\n    Logs a user out\n    "
+  ], 
+  "/api/auth/signup": [
+    [
+      "POST"
+    ], 
+    "\n    Creates a new user and logs them in\n    "
+  ], 
+  "/api/auth/unauthorized": [
+    [
+      "GET"
+    ], 
+    "\n    Returns unauthorized JSON when flask-login authentication fails\n    "
+  ], 
+  "/api/docs": [
+    [
+      "GET"
+    ], 
+    "\n    Returns all API routes and their doc strings\n    "
+  ], 
+  "/api/messages/<int:id>": [
+    [
+      "POST"
+    ], 
+    null
+  ], 
+  "/api/mismatches/<int:id>": [
+    [
+      "DELETE"
+    ], 
+    null
+  ], 
+  "/api/mismatches/user/<int:id>": [
+    [
+      "GET"
+    ], 
+    null
+  ], 
+  "/api/questions/<int:id>": [
+    [
+      "PUT"
+    ], 
+    null
+  ], 
+  "/api/users/": [
+    [
+      "DELETE"
+    ], 
+    "\n    Delete logged in user\n    "
+  ], 
+  "/api/users/<int:id>": [
+    [
+      "GET"
+    ], 
+    "\n    Query for a user by id and returns that user in a dictionary\n    "
+  ], 
+  "/api/users/discover": [
+    [
+      "GET"
+    ], 
+    null
+  ], 
+  "/api/users/dislikes": [
+    [
+      "DELETE"
+    ], 
+    null
+  ], 
+  "/api/users/likes": [
+    [
+      "DELETE"
+    ], 
+    null
+  ], 
+  "/api/users/preferences": [
+    [
+      "PUT"
+    ], 
+    "\n    Update user discover preferences\n    "
+  ], 
+  "/api/users/update": [
+    [
+      "PUT"
+    ], 
+    "\n    Update user info\n    "
+  ]
+}
