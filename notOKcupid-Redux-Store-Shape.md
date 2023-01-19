@@ -1,3 +1,5 @@
+# notOKcupid Redux Store Shape
+````
 store = {
   session: {
         user: {
@@ -20,3 +22,4 @@ store = {
               },
         }
 }
+````
